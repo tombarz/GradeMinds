@@ -1,0 +1,19 @@
+Question ID: 3
+Type: short
+Question: Define "overfitting" in machine learning.
+
+Reference Answers: A model fits noise/idiosyncrasies of the training data; performs well on training but poorly on unseen data; poor generalization
+Rubric:
+- 100%: mentions memorizing/noise + poor generalization (both ideas).
+- 70–90%: one core idea stated clearly.
+- ≤50%: vague or incorrect.
+
+Student Answer ID: 1
+Answer: Overfitting occurs when a model memorizes noise and idiosyncrasies of the training data, so it performs poorly on unseen examples.
+
+Student Answer ID: 2
+Answer: Overfitting is when a model generalizes better than on training and gets higher accuracy on new data.
+
+Student Answer ID: 3
+Answer: Overfitting is when performance is good on training but notably worse on validation.
+
